@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Livro digital com 100 receitas práticas.">
+<title>Sabores de Casa | 100 Receitas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#inicio">✿ Sabores de Casa</a><button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="mainNav"><a href="#inicio">Início</a><a href="#receitas">Receitas</a><a href="#acesso">Meu acesso</a></nav></header>
+<main>
+<section class="hero" id="inicio"><div class="hero-copy"><span class="eyebrow">SEU LIVRO DIGITAL DE RECEITAS</span>
+<h1>Um toque de carinho em <em>cada receita.</em></h1><p>Inspire-se, prepare pratos deliciosos e transforme momentos simples em boas lembranças.</p>
+<div class="hero-actions"><a class="button button-dark" href="#receitas">Explorar as 100 receitas →</a><button class="button button-outline" type="button" id="buyRecipesButton" class="button button-buy">Comprar receitas • R$ 14,99</button></div><div class="hero-note">✦ Receitas organizadas para facilitar seu dia a dia</div></div>
+<div class="hero-visual"><div class="hero-photo"></div><div class="floating-note"><strong>100</strong><span>receitas para<br>experimentar</span></div><div class="hero-stamp">FEITO COM<br>CARINHO</div></div></section>
+<section class="highlights"><div><span class="highlight-icon">♡</span><div><strong>Feitas para você</strong><small>Ideias para todos os momentos</small></div></div>
+<div><span class="highlight-icon">♨</span><div><strong>Passo a passo</strong><small>Ingredientes e preparo</small></div></div><div><span class="highlight-icon">↓</span><div><strong>Baixe e guarde</strong><small>Salve suas receitas favoritas</small></div></div></section>
+<section class="access-section" id="acesso"><div><span class="eyebrow">ÁREA DO CLIENTE</span><h2>Já tem seu acesso?</h2><p>Digite a senha que recebeu para habilitar a demonstração de acesso.</p></div>
+<form id="accessForm" class="access-form"><label for="accessPassword">Sua senha</label><div class="password-row"><input id="accessPassword" type="password" placeholder="Digite sua senha" autocomplete="off"><button class="button button-dark" type="submit">Entrar</button></div><small id="accessMessage" aria-live="polite"></small></form></section>
+<section class="recipes-section" id="receitas"><div class="section-heading"><div><span class="eyebrow">ENCONTRE SUA INSPIRAÇÃO</span><h2>Receitas para todos os dias</h2><p>Escolha uma categoria ou pesquise pelo nome da receita.</p></div><span class="total-count" id="totalCount">100 receitas</span></div>
+<div id="lockedNotice" class="locked-notice"><span class="lock-symbol">🔒</span><div><strong>Conteúdo exclusivo para clientes</strong><p>Digite sua senha de acesso para visualizar e baixar as 100 receitas.</p></div><a class="button button-dark" href="#acesso">Tenho uma senha</a></div><div class="toolbar"><input type="search" id="searchInput" placeholder="⌕  Buscar uma receita..." aria-label="Buscar receita"><div id="categoryFilters" class="filters"></div></div>
+<div class="download-all-wrap" id="downloadAllWrap" hidden><button id="downloadAll" class="button button-dark">↓ Baixar as 100 receitas</button></div><div id="recipeGrid" class="recipe-grid"></div><p id="emptyState" class="empty-state" hidden>Nenhuma receita encontrada. Tente outra busca.</p><button id="showMore" class="button button-outline">Mostrar mais receitas</button></section>
+<section class="purchase"><div><span class="eyebrow">OFERTA ESPECIAL • ACESSO COMPLETO</span><h2>Leve mais sabor para sua rotina.</h2><div class="offer-price"><span>PREÇO IMPERDÍVEL</span><strong>R$ 14,99</strong><small>Pagamento único • acesso às 100 receitas</small></div><p>Tenha acesso a todas as receitas, consulte os ingredientes e o modo de preparo e baixe o conteúdo para guardar. Use a chave Pix ao lado para pagar.</p></div>
+<div class="pix-box"><span class="pix-label">CHAVE PIX</span><code id="pixKey">53e6cff8-030a-4646-afb6-e37791efe672</code><button id="copyPix" class="button button-dark">Copiar chave Pix</button><small id="pixMessage" aria-live="polite"></small></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#inicio">✿ Sabores de Casa</a><p>Receitas simples, momentos especiais.</p><small>© 2026 Sabores de Casa. Todos os direitos reservados.</small></footer>
+<div class="modal" id="paymentModal" aria-hidden="true"><div class="modal-backdrop" id="paymentBackdrop"></div><article class="modal-card payment-modal-card" role="dialog" aria-modal="true" aria-labelledby="paymentTitle"><button class="modal-close" id="closePayment" aria-label="Fechar">×</button><div class="modal-content"><span class="eyebrow">ACESSO EXCLUSIVO</span><h2 id="paymentTitle">Desbloqueie as 100 receitas</h2><div class="modal-price"><span>OFERTA ESPECIAL</span><strong>R$ 14,99</strong><small>Pagamento único pelo acesso completo</small></div><p>Compre uma vez e tenha acesso às 100 receitas, com ingredientes, modo de preparo e opção de baixar.</p><div class="pix-box modal-pix"><span class="pix-label">CHAVE PIX</span><code id="modalPixKey">53e6cff8-030a-4646-afb6-e37791efe672</code><button id="copyModalPix" class="button button-dark">Copiar chave Pix</button><small id="modalPixMessage" aria-live="polite"></small></div><p class="payment-instructions">Depois de pagar, envie o comprovante ao vendedor pelo canal combinado. Após a conferência, você receberá sua senha de acesso.</p><a class="button button-outline" href="#acesso" id="goToPassword">Já paguei e recebi minha senha</a></div></article></div>
+<div class="modal" id="recipeModal" aria-hidden="true"><div class="modal-backdrop" id="modalBackdrop"></div><article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<button class="modal-close" id="closeModal" aria-label="Fechar">×</button><img id="modalImage" src="" alt=""><div class="modal-content"><span class="eyebrow" id="modalCategory"></span><h2 id="modalTitle"></h2><div class="recipe-meta" id="modalMeta"></div><h3>Ingredientes</h3><ul id="modalIngredients"></ul><h3>Modo de preparo</h3><p id="modalMethod"></p><button id="downloadRecipe" class="button button-dark">↓ Baixar esta receita</button></div></article></div>
+<script src="recipes.js"></script><script src="script.js"></script>
+</body></html>

@@ -1,0 +1,21 @@
+SABORES DE CASA — SITE DE 100 RECEITAS
+
+ARQUIVOS
+- index.html: estrutura do site
+- style.css: aparência e layout responsivo
+- recipes.js: conteúdo das 100 receitas
+- script.js: funcionamento, senha, bloqueio, Pix e downloads
+
+COMO PUBLICAR
+Envie os quatro arquivos para a mesma pasta da hospedagem e abra o index.html pelo endereço do site.
+
+PREÇO E PAGAMENTO
+O site destaca a oferta de R$ 14,99 na seção de compra e na janela de desbloqueio. A chave Pix cadastrada é exibida para cópia. A confirmação do pagamento e o envio da senha são manuais.
+
+SENHAS DE ACESSO
+2026receitas
+2027receitas
+2028receitas
+
+IMPORTANTE SOBRE SEGURANÇA
+Esta versão usa somente HTML, CSS e JavaScript. As senhas ficam no código JavaScript e podem ser descobertas por alguém com conhecimento técnico. O bloqueio é visual, não uma proteção segura do conteúdo. O pagamento Pix também não é confirmado automaticamente. Para proteger realmente as receitas e validar pagamentos, será necessário um backend e integração com um provedor de pagamento.
